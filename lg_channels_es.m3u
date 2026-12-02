@@ -1,4 +1,4 @@
-#EXTM3U x-tvg-url="https://raw.githubusercontent.com/BuddyChewChew/lg-playlist-generator/main/lg_channels_es.xml"
+#EXTM3U x-tvg-url="https://raw.githubusercontent.com/davidamalla/LGEPG/main/lg_channels_es.xml"
 #EXTINF:-1 tvg-id="foxlivenow_foxlivenow_US" tvg-name="LiveNOW from FOX" tvg-logo="https://d3bd0tgyk368z1.cloudfront.net/resized_images/FOXLIVENOW/resized_10f350f21586f687ee8e06f8f42fff303687ccaeb3326656480ee839479bf9c2_1920x1080alwaysliveimagejpg_400_225.png" group-title="News",LiveNOW from FOX
 https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg00488-foxdigital-livenowbyfox-lgus/playlist.m3u8
 #EXTINF:-1 tvg-id="newsmax_nwsmx_US" tvg-name="Newsmax N2" tvg-logo="https://d3bd0tgyk368z1.cloudfront.net/resized_images/NWSMX/resized_8b38d00eb61bb0710ada63c88ad92e0a6933e9744bc94fd5ddef4f3c9f31a9b5_firsteditionjpg_400_225.png" group-title="News",Newsmax N2
