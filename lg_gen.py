@@ -15,8 +15,8 @@ M3U_FILENAME = "lg_channels_es.m3u"
 EPG_FILENAME = "lg_channels_es.xml"
 
 # User and Repo Details
-GITHUB_USERNAME = "BuddyChewChew"
-REPO_NAME = "lg-playlist-generator"
+GITHUB_USERNAME = "davidamalla"
+REPO_NAME = "LGEPG"
 # Corrected URL to point to root
 GITHUB_RAW_URL = f"https://raw.githubusercontent.com/{GITHUB_USERNAME}/{REPO_NAME}/main/{EPG_FILENAME}"
 
