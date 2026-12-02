@@ -42,6 +42,7 @@ jobs:
           from xml.etree import ElementTree as ET
 
           output_dir = 'LG_Channels_EPG_output'
+          print("Contenido de la carpeta:", os.listdir(output_dir))
           files = sorted(glob.glob(os.path.join(output_dir, 'LG_Channels_*.xml')))
           if not files:
               raise SystemExit('No LG_Channels_*.xml files found to combine.')
