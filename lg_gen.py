@@ -19,8 +19,8 @@ GITHUB_RAW_URL = f"https://raw.githubusercontent.com/{GITHUB_USERNAME}/{REPO_NAM
 
 headers = {
     'user-agent': USER_AGENT,
-    'x-device-country': COUNTRY_CODE,
-    'x-device-language': LANGUAGE_CODE,
+    'x-device-country': ES,
+    'x-device-language': es,
 }
 
 def fetch_data():
