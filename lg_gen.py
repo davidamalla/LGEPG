@@ -22,8 +22,8 @@ GITHUB_RAW_URL = f"https://raw.githubusercontent.com/{GITHUB_USERNAME}/{REPO_NAM
 
 headers = {
     'user-agent': USER_AGENT,
-    'x-device-country': 'US',
-    'x-device-language': 'en',
+    'x-device-country': 'ES',
+    'x-device-language': 'es',
     'accept': 'application/json, text/plain, */*',
     'referer': 'https://channel-lineup.lgchannels.com/',
     'origin': 'https://channel-lineup.lgchannels.com',
