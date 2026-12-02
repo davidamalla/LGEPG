@@ -34,8 +34,8 @@ jobs:
             --timeout 30
             
       - name: Combine EPG XML files
+        shell: python
         run: |
-          python3 - <<'EOF'
           import gzip
           import glob
           import os
@@ -58,7 +58,7 @@ jobs:
               ET.ElementTree(root).write(f_out, encoding='utf-8', xml_declaration=False)
 
           print(f'Combined {len(files)} country files into all.xml.gz')
-          EOF
+
 
       - name: Commit all EPG files (per-region + combined)
         run: |
