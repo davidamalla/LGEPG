@@ -32,8 +32,8 @@ jobs:
             --output-dir LG_Channels_EPG_output \
             --workers 4 \
             --timeout 30
-
-      - name: Combine and compress all EPG files (all.xml.gz only)
+            
+      - name: Combine EPG XML files
         run: |
           python3 - <<'EOF'
           import gzip
