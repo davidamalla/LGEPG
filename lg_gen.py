@@ -10,19 +10,23 @@ import zlib
 API_URL = 'https://api.lgchannels.com/api/v1.0/schedulelist'
 USER_AGENT = 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36'
 
-# Filenames actualizados para España
-M3U_FILENAME = "lg_channels_es.m3u"
-EPG_FILENAME = "lg_channels_es.xml"
+# Filenames (Removed playlists directory)
+M3U_FILENAME = "lg_channels_us.m3u"
+EPG_FILENAME = "lg_channels_us.xml"
 
-# ...
+# User and Repo Details
+GITHUB_USERNAME = "BuddyChewChew"
+REPO_NAME = "lg-playlist-generator"
+# Corrected URL to point to root
+GITHUB_RAW_URL = f"https://raw.githubusercontent.com/{GITHUB_USERNAME}/{REPO_NAME}/main/{EPG_FILENAME}"
 
 headers = {
     'user-agent': USER_AGENT,
-    'x-device-country': 'ES',     # Cambiado de 'US' a 'ES'
-    'x-device-language': 'es',    # Cambiado de 'en' a 'es'
+    'x-device-country': 'US',
+    'x-device-language': 'en',
     'accept': 'application/json, text/plain, */*',
-    'referer': 'https://lgchannels.com',
-    'origin': 'https://lgchannels.com',
+    'referer': 'https://channel-lineup.lgchannels.com/',
+    'origin': 'https://channel-lineup.lgchannels.com',
 }
 
 MAX_RETRIES = 3
