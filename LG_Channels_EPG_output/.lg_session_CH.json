@@ -28,11 +28,11 @@
     "deviceUniqueID": "8c2f1866ab3e561ecbf18d9ebaa754d69db0973b14bb601344e43cae2b56f6277888ff20c6b419ea21cb3ea69f7fe7d93726b1ad027e1765cbd1a195e5b26ac4",
     "accessTokenDuration": 6900000,
     "refreshTokenDuration": 604500000,
-    "deviceSecret": "dvrZCiGNqrodtrLsqwPbVbAYkK7H+7J5ye++hGi+0vc+kemttqrOcvIFoL61jhKUC0MWzkiOTPiWNQZts0KX/9bnKhmNWicFZw9Ljv0kMGUDJW7yWevgWBrNSfFk0sVHKp+tHXyvkuOXF59MiKPbzw==",
-    "accessToken": "eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJlaWMudHYud2lzZWxnLmNvbSIsImF1ZCI6WyJ3aXNlbGcuY29tIl0sImlhdCI6MTc5Nzg0MDA3NSwiZXhwIjoxNzk3ODQ3Mjc1LCJtYWNBZGRyZXNzIjoiOGMyZjE4NjZhYjNlNTYxZWNiZjE4ZDllYmFhNzU0ZDY5ZGIwOTczYjE0YmI2MDEzNDRlNDNjYWUyYjU2ZjYyNzc4ODhmZjIwYzZiNDE5ZWEyMWNiM2VhNjlmN2ZlN2Q5MzcyNmIxYWQwMjdlMTc2NWNiZDFhMTk1ZTViMjZhYzQifQ.EFLaVjh2F-FGA6tthhvq8jNMFP6YQlngvFkVreGptY4",
-    "refreshToken": "d036903d-b75e-4a81-a35c-fda371763200:1798444875"
+    "deviceSecret": "cFS/mEDQBNOtkQIsJ0Ec1zQlaF9cfY4zB6UGJfzO7Ra4wQvz3lXMgFqysvD221PT3S/H9x0wnehnXxQhFaqei45lpc4E+/v0nCwri2qy8eBaCLLGwWciziULcQSQqy91lzj4yIyIeGIjb/HmbH6ywg==",
+    "accessToken": "eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJlaWMudHYud2lzZWxnLmNvbSIsImF1ZCI6WyJ3aXNlbGcuY29tIl0sImlhdCI6MTc5Nzg1MDg3NiwiZXhwIjoxNzk3ODU4MDc2LCJtYWNBZGRyZXNzIjoiOGMyZjE4NjZhYjNlNTYxZWNiZjE4ZDllYmFhNzU0ZDY5ZGIwOTczYjE0YmI2MDEzNDRlNDNjYWUyYjU2ZjYyNzc4ODhmZjIwYzZiNDE5ZWEyMWNiM2VhNjlmN2ZlN2Q5MzcyNmIxYWQwMjdlMTc2NWNiZDFhMTk1ZTViMjZhYzQifQ.SflDJ-wfSO2xNS_cH4_4QbkU23AuDmdzHfVePGG2gz8",
+    "refreshToken": "090a7b52-2402-4064-9247-dbf088625617:1798455676"
   },
   "cluster": "EIC",
   "country": "CH",
-  "saved_at_unix": 1797840075.7961726
+  "saved_at_unix": 1797850876.618912
 }
