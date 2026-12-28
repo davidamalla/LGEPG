@@ -32,11 +32,14 @@ jobs:
             --output-dir LG_Channels_EPG_output \
             --timeout 30
 
-      - name: Commit ES EPG file
+      - name: Compress EPG to xml.gz
+        run: gzip -9 -k -f -n LG_Channels_EPG_output/LG_Channels_ES.xml
+
+      - name: Commit ES EPG files
         run: |
           git config user.name "github-actions[bot]"
-          git config user.email "github-actions[bot]@://github.com"
-          git add LG_Channels_EPG_output/LG_Channels_ES.xml
+          git config user.email "github-actions[bot]@https://github.com"
+          git add LG_Channels_EPG_output/LG_Channels_ES.xml LG_Channels_EPG_output/LG_Channels_ES.xml.gz
           git add LG_Channels_EPG_output/.lg_session_*.json 2>/dev/null || true
           git commit -m "chore: update LG EPG ES (run ${{ github.run_id }})" || echo "No changes to commit"
           git push
