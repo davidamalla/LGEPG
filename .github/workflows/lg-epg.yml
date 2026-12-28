@@ -34,24 +34,19 @@ jobs:
 
       - name: Compress EPG to xml.gz
         run: |
-          shopt -s nullglob
-          files=(LG_Channels_EPG_output/*.xml)
-          if [ ${#files[@]} -eq 0 ]; then
-            echo "No se encontró ningún .xml en LG_Channels_EPG_output"
-            ls -la
-            exit 1
-          fi
-          for f in "${files[@]}"; do
+          set -e
+          find LG_Channels_EPG_output -type f -name '*.xml' -print0 | while IFS= read -r -d '' f; do
             gzip -9 -c -n "$f" > "${f}.gz"
           done
-          ls -lh LG_Channels_EPG_output
+          find LG_Channels_EPG_output -type f -exec ls -lh {} +
 
       - name: Commit ES EPG files
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@https://github.com"
-          git add -f LG_Channels_EPG_output/*.xml LG_Channels_EPG_output/*.xml.gz
+          find LG_Channels_EPG_output -type f \( -name '*.xml' -o -name '*.xml.gz' \) -exec git add -f {} +
           git add LG_Channels_EPG_output/.lg_session_*.json 2>/dev/null || true
+          git status --short
           git commit -m "chore: update LG EPG ES (run ${{ github.run_id }})" || echo "No changes to commit"
           git push
         env:
